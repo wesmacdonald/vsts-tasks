@@ -8,7 +8,7 @@
   "author": "Microsoft Corporation",
   "license": "MIT",  
   "dependencies": {
-    "request": "2.74.0",
+    "request": "2.88.2",
     "vsts-task-lib": "0.9.20"
   }
 }
