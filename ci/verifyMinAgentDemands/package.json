@@ -9,8 +9,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@octokit/rest": "^17.0.0",
-    "azure-pipelines-task-lib": "^5.2.8",
+    "@octokit/rest": "^22.0.1",
+    "azure-pipelines-task-lib": "^5.283.3",
     "semver": "^7.6.3"
   }
 }
