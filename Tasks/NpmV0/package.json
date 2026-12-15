@@ -25,7 +25,7 @@
     "azure-pipelines-tasks-utility-common": "^3.281.0",
     "@types/node": "^24.10.0",
     "@types/semver": "6.0.1",
-    "semver": "^7.6.3"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
