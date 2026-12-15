@@ -15,13 +15,13 @@
     "azure-pipelines-tasks-artifacts-common": "^2.282.1",
     "azure-pipelines-tasks-docker-common": "2.281.0",
     "azure-pipelines-tasks-utility-common": "^3.281.0",
-    "minimatch": "3.1.5"
+    "minimatch": "11.0.12"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
   },
   "overrides": {
-    "minimatch": "3.1.5",
+    "minimatch": "11.0.12",
     "@azure/identity": {
       ".": "4.13.1",
       "@azure/abort-controller": "2.1.2",
